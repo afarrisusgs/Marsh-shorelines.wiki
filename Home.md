@@ -1,13 +1,13 @@
 Welcome to the Marsh-shorelines wiki!
 
-Later I'll add info about the first steps in Arc:
+# Later I'll add info about the first steps in Arc:
 load las data
 grid data
 extract MTL contour
 clean up contour
 export contour as csv file
 
-Now I want to explain the Matlab processing.
+# Now I want to explain the Matlab processing.
 Create a directory you want to store output in.  Navigate to this directory in Matlab.
 Run prepareDataGeneral.m
 This will ask you where the las data is stored and to select the contour you created in Arc.
