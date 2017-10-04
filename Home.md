@@ -1,6 +1,6 @@
 Welcome to the Marsh-shorelines wiki!
 
-# First steps in Arc:
+# Arc processing:
 ### 1. Download data from NOAA
 ### 2. Make geodatabase
 ### 3. Create LAS dataset 
