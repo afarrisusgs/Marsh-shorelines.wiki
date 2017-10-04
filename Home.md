@@ -1,11 +1,45 @@
 Welcome to the Marsh-shorelines wiki!
 
-# Later I'll add info about the first steps in Arc:
-load las data
-grid data
-extract MTL contour
-clean up contour
-export contour as csv file
+# First steps in Arc:
+1. Download data from NOAA
+2. Make geodatabase
+3. Create LAS dataset 
+Data management: 
+LAS Datset:
+ Create LAS Dataset
+4. LAS to raster 
+Conversion Tools: 
+To Raster: 
+LAS dataset to raster
+Keep defaults except Cellsize = 1
+5.  Contour MTL
+3D Analyst: 
+Raster Surface: 
+Contour
+6.  Smooth line 
+Cartography Tools: 
+Generalization: 
+Smooth Line
+Defaults (smoothing algorithm  “PAEK”) except smoothing tolerance = 50
+7.  Clean up line 
+“editor” drop down; “selection” drop down, shape length < 50
+8.  Convert Feature to points 
+XToolsPro:
+ Feature Conversions: 
+Convert Features to Points
+Defaults except ID field, add “amy”
+9. Add XY coordinates 
+Data Management Tools: 
+Features: 
+Add XY Coordinates
+10. Output data 
+Open attribute table, 
+Click on arrow next to leftmost icon, select export
+Click on folder browsing icon
+Click on ‘save as type’ pulldown, select “text file”
+Navigate to correct directory
+Type in name and include extension “.csv
+Click OK
 
 # Now I want to explain the Matlab processing.
 The work is done region by region.  For each region create a directory you want to store output in.  Navigate to this directory in Matlab. Now for each file/area in the region you need to:
