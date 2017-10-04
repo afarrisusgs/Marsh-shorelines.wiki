@@ -10,7 +10,7 @@ Conversion Tools:  To Raster:  LAS dataset to raster  (Keep defaults except Cell
 ### 5.  Contour MTL
 3D Analyst:  Raster Surface:  Contour
 ### 6.  Smooth line 
-Cartography Tools:  Generalization:  Smooth Line  (Keep defaults: smoothing algorithm  “PAEK”) except smoothing tolerance = 50)
+Cartography Tools:  Generalization:  Smooth Line  (Keep defaults: smoothing algorithm  “PAEK” except smoothing tolerance = 50)
 ### 7.  Clean up line 
 “editor” drop down; “selection” drop down, shape length < 50
 ### 8.  Convert Feature to points 
