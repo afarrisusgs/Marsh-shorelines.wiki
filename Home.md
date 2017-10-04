@@ -26,7 +26,7 @@ Navigate to correct directory
 Type in name and include extension “.csv
 Click OK
 
-# Now I want to explain the Matlab processing.
+# Matlab processing.
 The work is done region by region.  For each region create a directory you want to store output in.  Navigate to this directory in Matlab. Now for each file/area in the region you need to:
 * Run `prepareDataGeneral.m`
 This will ask you where the las data is stored and to select the contour you created in Arc.
