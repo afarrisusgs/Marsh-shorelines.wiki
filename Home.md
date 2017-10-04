@@ -4,34 +4,19 @@ Welcome to the Marsh-shorelines wiki!
 ### 1. Download data from NOAA
 ### 2. Make geodatabase
 ### 3. Create LAS dataset 
-Data management: 
-LAS Datset:
-Create LAS Dataset:
+Data management:  LAS Datset:  Create LAS Dataset:
 ### 4. LAS to raster 
-Conversion Tools: 
-To Raster: 
-LAS dataset to raster
-Keep defaults except Cellsize = 1
+Conversion Tools:  To Raster:  LAS dataset to raster  (Keep defaults except Cellsize = 1)
 ### 5.  Contour MTL
-3D Analyst: 
-Raster Surface: 
-Contour
+3D Analyst:  Raster Surface:  Contour
 ### 6.  Smooth line 
-Cartography Tools: 
-Generalization: 
-Smooth Line
-Defaults (smoothing algorithm  “PAEK”) except smoothing tolerance = 50
+Cartography Tools:  Generalization:  Smooth Line  (Keep defaults: smoothing algorithm  “PAEK”) except smoothing tolerance = 50)
 ### 7.  Clean up line 
 “editor” drop down; “selection” drop down, shape length < 50
 ### 8.  Convert Feature to points 
-XToolsPro:
- Feature Conversions: 
-Convert Features to Points
-Defaults except ID field, add “amy”
+XToolsPro:  Feature Conversions:  Convert Features to Points (Keep defaults except ID field, add “amy”)
 ### 9. Add XY coordinates 
-Data Management Tools: 
-Features: 
-Add XY Coordinates
+Data Management Tools:  Features:  Add XY Coordinates
 ### 10. Output data 
 Open attribute table, 
 Click on arrow next to leftmost icon, select export
