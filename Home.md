@@ -1,13 +1,13 @@
 Welcome to the Marsh-shorelines wiki!
 
 # First steps in Arc:
-1. Download data from NOAA
-2. Make geodatabase
-3. Create LAS dataset 
+### 1. Download data from NOAA
+### 2. Make geodatabase
+### 3. Create LAS dataset 
 Data management: 
 LAS Datset:
- Create LAS Dataset
-4. LAS to raster 
+Create LAS Dataset:
+### 4. LAS to raster 
 Conversion Tools: 
 To Raster: 
 LAS dataset to raster
